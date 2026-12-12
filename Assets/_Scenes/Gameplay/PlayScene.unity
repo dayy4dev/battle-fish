@@ -150,10 +150,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cbd4fe7637a91a44a9b6492b7a12ee56, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoxelPixelWater
-  gridSize: 64
+  gridSize: 128
   cellSize: 0.5
   waveSpeed: 0.5
-  noiseScale: 0.15
+  noiseScale: 0.25
   waveHeight: 0.8
   darkestWaterColor: {r: 0.05, g: 0.15, b: 0.45, a: 0.57254905}
   shadowWaterColor: {r: 0.1, g: 0.35, b: 0.7, a: 0.6039216}
@@ -171,8 +171,8 @@ Transform:
   m_GameObject: {fileID: 237739823}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -39.87, y: 0, z: -39.77}
+  m_LocalScale: {x: 2, y: 1, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -341,8 +341,8 @@ Transform:
   m_GameObject: {fileID: 300516094}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0}
-  m_LocalScale: {x: 8, y: 1, z: 8}
+  m_LocalPosition: {x: 28.401, y: -0, z: 24.1449}
+  m_LocalScale: {x: 13.679614, y: 1, z: 12.828371}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}

@@ -30,9 +30,9 @@ Material:
     m_Ints: []
     m_Floats:
     - _DepthMaxDistance: 3.5
-    - _FoamCutoff: 0.548
-    - _FoamDistance: 0.6
-    - _FoamSpeed: 0.37
+    - _FoamCutoff: 0.222
+    - _FoamDistance: 0.4
+    - _FoamSpeed: 0.2
     - _FresnelPower: 1
     - _NormalStrength: 1.28
     - _RippleScale: 1
