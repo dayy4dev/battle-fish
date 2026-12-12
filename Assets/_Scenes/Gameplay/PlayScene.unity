@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 127453117}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -144,7 +144,7 @@ Transform:
   m_GameObject: {fileID: 127453116}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.5, z: 5}
+  m_LocalPosition: {x: 0, y: 0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -558,7 +558,7 @@ Transform:
   m_GameObject: {fileID: 1437091481}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalPosition: {x: 1, y: 0, z: -0}
   m_LocalScale: {x: 30, y: 1, z: 30}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -731,15 +731,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1483294207886984623, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.30259
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 1483294207886984623, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1483294207886984623, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.68599
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1483294207886984623, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
       propertyPath: m_LocalRotation.w
