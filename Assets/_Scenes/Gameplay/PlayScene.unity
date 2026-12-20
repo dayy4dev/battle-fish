@@ -426,6 +426,51 @@ Transform:
   m_Children: []
   m_Father: {fileID: 730802984}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1400613706 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5079981138800023539, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
+  m_PrefabInstance: {fileID: 1678551560}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1400613707
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400613706}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1400613708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400613706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f0293101cea0eb4f8f047776da4751b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 100
+  invulnerabilityDuration: 0.2
+  destroyOnDeath: 1
+  destroyDelay: 0
+  spriteRenderer: {fileID: 277277747}
+  hitFlashColor: {r: 1, g: 0.35, b: 0.35, a: 1}
+  flashDuration: 0.1
 --- !u!1001 &1678551560
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -502,13 +547,23 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnemyRanged_Test
       objectReference: {fileID: 0}
+    - target: {fileID: 5079981138800023539, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1483294207886984623, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1045800088}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5079981138800023539, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1400613708}
+    - targetCorrespondingSourceObject: {fileID: 5079981138800023539, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1400613707}
   m_SourcePrefab: {fileID: 100100000, guid: 1a6cb502e1939a344bbd695bb843b161, type: 3}
 --- !u!1 &1745874226
 GameObject:
@@ -650,6 +705,8 @@ GameObject:
   - component: {fileID: 1923394668}
   - component: {fileID: 1923394671}
   - component: {fileID: 1923394672}
+  - component: {fileID: 1923394674}
+  - component: {fileID: 1923394673}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -752,6 +809,42 @@ CapsuleCollider:
   m_Height: 1
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1923394673
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1923394667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb4472b0a9a1fd841bfad0c6b719a056, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Projectile
+  speed: 15
+  damage: 10
+  lifeTime: 4
+  ownerTag: 
+  groundTag: Ground
+--- !u!114 &1923394674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1923394667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f0293101cea0eb4f8f047776da4751b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 100
+  invulnerabilityDuration: 0.2
+  destroyOnDeath: 0
+  destroyDelay: 0
+  spriteRenderer: {fileID: 0}
+  hitFlashColor: {r: 1, g: 0.35, b: 0.35, a: 1}
+  flashDuration: 0.1
 --- !u!1 &2091218894
 GameObject:
   m_ObjectHideFlags: 0
